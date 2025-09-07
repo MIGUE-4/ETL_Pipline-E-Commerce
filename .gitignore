@@ -1,0 +1,7 @@
+.venv
+.pytest_cache
+tests
+european_database.sqlite
+olist.db
+dataset
+.env
