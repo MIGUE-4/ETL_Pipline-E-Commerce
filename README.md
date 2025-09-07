@@ -1,7 +1,7 @@
-# Sprint project 01
+# Project 01
 > E-Commerce Data Pipeline
 
-Hi! this is the first of several projects we're going to be working on during this course.
+Hi! this is the first of several projects we're going to be working on.
 
 we will be expected to finish this on wer own, but we can use the available channels on Discord to ask questions and help others. Please read the entire notebook before starting, this will give we a better idea of what we need to accomplish.
 
