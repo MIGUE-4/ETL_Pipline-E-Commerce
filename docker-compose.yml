@@ -1,0 +1,19 @@
+services:
+  sleek-airflow:
+    build: .
+    image: sleek-airflow:latest
+
+    environment:
+      - PYTHONPATH=/opt/airflow:/opt/airflow/src
+
+    volumes:
+      - ./airflow:/opt/airflow
+      - ./airflow/src:/opt/airflow/src  
+      - ./airflow/dataset:/opt/airflow/dataset
+      - ./airflow/queries:/opt/airflow/queries
+
+    ports:
+      - "8080:8080"
+
+    command: airflow standalone
+
